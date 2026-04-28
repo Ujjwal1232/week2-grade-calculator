@@ -1,0 +1,14 @@
+RESULT SUMMARY
+============================================================
+Name               Avg    Grade   Comment
+------------------------------------------------------------
+Ujjwal            87.7        B   Very Good!
+Rahul             80.0        B   Very Good!
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students: 2
+Class Average: 83.83
+Highest: 87.67 (Ujjwal)
+Lowest: 80.00 (Rahul)
